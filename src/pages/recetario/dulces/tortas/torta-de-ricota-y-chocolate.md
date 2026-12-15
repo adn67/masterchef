@@ -1,6 +1,6 @@
 ---
 layout: ../../../../layouts/RecetaLayout.astro
-title: "Torta de ricota"
+title: "Torta de ricota y chocolate"
 category: "dulce"
 subcategory: "tortas"
 ingredients:
@@ -34,4 +34,4 @@ tags: ["tortas", "ricota"]
 
 5. Retirar del horno y dejar enfriar.
 
-[Receta original](https://blog.giallozafferano.it/cucinaplus/torta-ricotta-e-cioccolato-morbidissima/)
+<a href="https://blog.giallozafferano.it/cucinaplus/torta-ricotta-e-cioccolato-morbidissima/" target="_blank" rel="noopener noreferrer">Receta original</a>
