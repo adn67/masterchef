@@ -63,8 +63,3 @@ tags: ["tortas", "ricota"]
 7. Ajustar los bordes, pinchar la tapa. Opcional: pincelar con huevo y leche.
 8. Cocinar aproximadamente 45 minutos en horno a 180 °C.
 9. Dejar enfriar para que el relleno se solidifique.
-
-
-
-
-
