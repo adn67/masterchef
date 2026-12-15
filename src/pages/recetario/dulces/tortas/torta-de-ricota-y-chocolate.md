@@ -34,4 +34,6 @@ tags: ["tortas", "ricota"]
 
 5. Retirar del horno y dejar enfriar.
 
-<a href="https://blog.giallozafferano.it/cucinaplus/torta-ricotta-e-cioccolato-morbidissima/" target="_blank" rel="noopener noreferrer">Receta original</a>
+<a href="https://blog.giallozafferano.it/cucinaplus/torta-ricotta-e-cioccolato-morbidissima" target="_blank" rel="noopener noreferrer">Receta original</a>
+
+<a href="https://blog.giallozafferano.it/cucinaplus/torta-ricotta-e-cioccolato-morbidissima" target="_blank" rel="noopener noreferrer">Receta</a>
