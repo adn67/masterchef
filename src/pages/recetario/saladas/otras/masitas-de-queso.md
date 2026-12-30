@@ -20,6 +20,6 @@ tags: ["queso rallado", "manteca"]
 
 ### Procedimiento
 
-Mezclar los ingredientes.
+1. Mezclar los ingredientes.
 
-Poner la masa en la heladera 15 minutos antes de estirar.
+2. Poner la masa en la heladera 15 minutos antes de estirar.
